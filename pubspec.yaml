@@ -1,0 +1,96 @@
+name: smart_city
+description: AI-Powered Smart City Issue Reporting & Resolution System
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  flutter_riverpod: ^2.4.9
+  
+  # Firebase
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  firebase_storage: ^12.3.4
+  firebase_messaging: ^15.1.3
+  
+  # Google APIs
+  google_maps_flutter: ^2.5.0
+  google_maps_flutter_web: ^0.5.4+2
+  geolocator: ^10.1.0
+  geocoding: ^2.1.1
+  
+  # HTTP & API
+  http: ^1.1.2
+  dio: ^5.4.0
+  
+  # Image Processing
+  image_picker: ^1.0.5
+  video_player: ^2.8.1
+  cached_network_image: ^3.3.0
+  image: ^4.1.3
+  
+  # Local Storage
+  shared_preferences: ^2.2.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.1
+  
+  # UI & Design
+  cupertino_icons: ^1.0.6
+  flutter_svg: ^2.0.9
+  lottie: ^2.7.0
+  shimmer: ^3.0.0
+  fl_chart: ^0.65.0
+  timeline_tile: ^2.0.0
+  
+  # Utilities
+  intl: ^0.18.1
+  uuid: ^4.2.2
+  logger: ^2.0.2+1
+  connectivity_plus: ^5.0.2
+  permission_handler: ^11.1.0
+  url_launcher: ^6.2.2
+  
+  # Calendar Integration
+  add_2_calendar: ^2.2.1
+  table_calendar: ^3.0.9
+  
+  # Analytics & Monitoring
+  firebase_analytics: ^11.3.3
+  firebase_crashlytics: ^4.1.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.7
+  mockito: ^5.4.4
+
+flutter:
+  uses-material-design: true
+  
+  # Uncomment assets as you add them
+  # assets:
+  #   - assets/images/
+  #   - assets/icons/
+  #   - assets/animations/
+  
+  # Uncomment and download Poppins font from Google Fonts if needed
+  # fonts:
+  #   - family: Poppins
+  #     fonts:
+  #       - asset: assets/fonts/Poppins-Regular.ttf
+  #       - asset: assets/fonts/Poppins-Bold.ttf
+  #         weight: 700
+  #       - asset: assets/fonts/Poppins-SemiBold.ttf
+  #         weight: 600
+  #       - asset: assets/fonts/Poppins-Medium.ttf
+  #         weight: 500

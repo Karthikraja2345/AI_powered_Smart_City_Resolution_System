@@ -1,0 +1,21 @@
+// API Configuration
+// IMPORTANT: Never commit this file to version control
+// Add this file to .gitignore
+
+class ApiConfig {
+  // Google Cloud APIs
+  static const String visionApiKey = 'YOUR_VISION_API_KEY_HERE';
+  static const String geminiApiKey = 'YOUR_GEMINI_API_KEY_HERE';
+  static const String mapsApiKey = 'YOUR_MAPS_API_KEY_HERE';
+  
+  // Backend URLs
+  static const String cloudRunBaseUrl = 'YOUR_CLOUD_RUN_URL_HERE';
+  
+  // API Endpoints
+  static const String visionApiUrl = 'https://vision.googleapis.com/v1/images:annotate';
+  static const String geminiApiUrl = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-pro:generateContent';
+  
+  // Configuration
+  static const int apiTimeout = 30; // seconds
+  static const int maxRetries = 3;
+}
